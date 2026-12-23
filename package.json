@@ -1,0 +1,10 @@
+{
+  "name": "luxstay",
+  "version": "1.0.0",
+  "description": "LuxStay Hotel Booking & Management - Direct data.json Storage",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
