@@ -6,7 +6,7 @@ const { useState, useEffect, useMemo, useRef } = window.React;
 ['luxstay_data_v3', 'luxstay_db_ready', 'luxstay_wish_v3', 'luxstay_auth_v4'].forEach(k => {
   try { localStorage.removeItem(k); } catch {}
 });
-
+         
 const todayStr = () => new Date().toISOString().slice(0, 10);   
 const addDays = (d, days) => {                          
   const dt = new Date(d);
