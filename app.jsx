@@ -7,7 +7,7 @@ const { useState, useEffect, useMemo, useRef } = window.React;
   try { localStorage.removeItem(k); } catch {}
 });
 
-const todayStr = () => new Date().toISOString().slice(0, 10);
+const todayStr = () => new Date().toISOString().slice(0, 10);   
 const addDays = (d, days) => {
   const dt = new Date(d);
   dt.setDate(dt.getDate() + days);
